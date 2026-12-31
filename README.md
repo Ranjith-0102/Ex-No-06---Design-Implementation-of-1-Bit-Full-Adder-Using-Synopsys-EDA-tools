@@ -63,7 +63,7 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
 
 <img width="959" height="452" alt="Screenshot 2026-11-10 155421" src="https://github.com/user-attachments/assets/d8535c76-6abc-496f-88bb-cc7f1c9fce7b" />
 
-
+ 
 ## Results
 1. Successfully designed the **1-bit Full Adder** schematic using **Synopsys EDA tools**.
 2. Performed **transient analysis**, verifying the correct operation of the **Full Adder**.
